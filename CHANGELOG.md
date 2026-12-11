@@ -29,6 +29,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   handler per event that calls the latest render's handler. (Since 0.3.1 it
   had been at v0.1.4 and later, where `swap!` on a ratom is atomic.)
 
+## [0.3.2] - 2026-11-12
+
+### Changed
+
+- glimmer is pinned to v0.1.8. It picks up the placement fixes: a widget gained
+  after its siblings is put in slot order, including when a reused container's
+  child changes tag.
+
+## [0.3.1] - 2026-10-15
+
+### Changed
+
+- glimmer is pinned to v0.1.6. From v0.1.4 on, `swap!` on a ratom is atomic, so
+  concurrent swaps no longer lose writes.
+
 ## [0.3.0] - 2026-09-24
 
 ### Added
@@ -140,6 +155,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [Unreleased]: https://github.com/jolt-lang/glimmer-uikit/compare/v0.4.1...HEAD
 [0.4.1]: https://github.com/jolt-lang/glimmer-uikit/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/jolt-lang/glimmer-uikit/compare/v0.3.2...v0.4.0
+[0.3.2]: https://github.com/jolt-lang/glimmer-uikit/compare/v0.3.1...v0.3.2
+[0.3.1]: https://github.com/jolt-lang/glimmer-uikit/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/jolt-lang/glimmer-uikit/compare/v0.2.1...v0.3.0
 [0.2.1]: https://github.com/jolt-lang/glimmer-uikit/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/jolt-lang/glimmer-uikit/compare/v0.1.0...v0.2.0
